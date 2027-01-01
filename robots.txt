@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bayramsanat.github.io/sitemap.xml
